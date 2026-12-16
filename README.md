@@ -7,7 +7,7 @@ A comprehensive implementation and comparative study of **Conditional Generative
 ## 🏗️ Model Architectures & Training Setup
 
 ### 1. Image cGAN (Fashion-MNIST)
-* **Generator ($G$):** Takes a 100-dimensional latent noise vector ($z \sim \mathcal{N}(0, 1)$) concatenated with a 10-dimensional learned class embedding. Uses `Linear` + `BatchNorm1d` + `LeakyReLU` layers (`256 → 512 → 1024 → 784`) with a final `Tanh` activation to output $28 \times 28$ images.
+* **Generator ($G$):** Takes a 100-dimensional latent noise vector z concatenated with a 10-dimensional learned class embedding. Uses `Linear` + `BatchNorm1d` + `LeakyReLU` layers (`256 → 512 → 1024 → 784`) with a final `Tanh` activation to output $28 \times 28$ images.
 * **Discriminator ($D$):** Takes flattened $784$-pixel images concatenated with a 10-dimensional class embedding, passing through `Linear` + `LeakyReLU` + `Dropout(0.3)` layers (`512 → 256 → 1`) with a `Sigmoid` output.
 * **Hyperparameters:** Trained for **20 epochs** (`batch_size = 128`) using **Binary Cross-Entropy (BCE) Loss** and **Adam** optimizer (`lr = 0.0002`, $\beta_1 = 0.5$, $\beta_2 = 0.999$).
 
