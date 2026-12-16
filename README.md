@@ -21,11 +21,9 @@ Implementation and comparative analysis of **Conditional Generative Adversarial 
 
 ---
 
-## 🚀 Proposed Architectural Improvements
-
-1. **Dense Text Representations:** Replace sparse Bag-of-Words vectors with pre-trained **Word Embeddings** (e.g., GloVe, Word2Vec) or contextual embeddings.
-2. **Sequential Modeling:** Utilize **LSTM/GRU** layers or **Transformer-based** architectures to capture word order and syntactic coherence.
-3. **Stronger Conditioning:** Adopt **AC-GAN (Auxiliary Classifier GAN)** to penalize the generator when generated samples fail to match the target class label.
+## 🔮 Future Work
+* **Dense Representations:** Experiment with pre-trained **Word Embeddings** and sequential architectures (**LSTM** / **Transformers**) to capture semantic and syntactic structures in text generation.
+* **Enhanced Conditioning:** Integrate an **Auxiliary Classifier (AC-GAN)** framework to strengthen label adherence across imbalanced text classes.
 
 ---
 
